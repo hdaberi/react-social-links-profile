@@ -33,9 +33,9 @@ function UserInfo() {
   return (
     <div className="user-info">
       <img src={avatarImg} alt="avatar image" className="avatar-img" />
-      <h2 className="user-name">Jessica Randall</h2>
-      <h3 className="user-location">London,United Kingdom</h3>
-      <p className="user-description">"Front-end developer and avid reader."</p>
+      <h1 className="user-name">Jessica Randall</h1>
+      <p className="user-location">London,United Kingdom</p>
+      <p className="user-description">&quot;Front-end developer and avid reader.&quot;</p>
     </div>
   );
 }

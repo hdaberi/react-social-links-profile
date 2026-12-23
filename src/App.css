@@ -2,7 +2,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 100dvh;
+    min-block-size: 100dvh;
 }
 
 .profile-card {
@@ -14,8 +14,7 @@
     border-radius: var(--border-radius-card);
     background-color: var(--color-grey-800);
     color: var(--color-white);
-    max-width: 350px;
-    width: 100%;
+    inline-size: min(100%, 21.875rem);
 }
 
 .profile-card .user-info {
@@ -27,8 +26,8 @@
 }
 
 .profile-card .user-info .avatar-img {
-    width: 80px;
-    height: 80px;
+    inline-size: 5rem;
+    block-size: 5rem;
     border-radius: 50%;
     object-fit: contain;
 }
@@ -41,11 +40,12 @@
 .user-location {
     color: var(--color-green);
     font-size: var(--font-size-body);
+    font-weight: var(--font-weight-bold);
 }
 
 .user-description {
     font-size: .75rem;
-    margin-bottom: .5rem;
+    margin-block-end: .5rem;
 }
 
 .social-network {
@@ -62,7 +62,7 @@
     padding: .75rem 1rem;
     background-color: var(--color-grey-700);
     border-radius: var(--border-radius-btn);
-    font-size: 12px;
+    font-size: 0.75rem;
     font-weight: var(--font-weight-semi-bold);
     transition: var(--transition-fast);
 }

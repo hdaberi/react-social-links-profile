@@ -9,9 +9,9 @@ const socialList = [
 ];
 function App() {
   return (
-    <div className="container">
+    <main className="container">
       <ProfileCard socialList={socialList} />
-    </div>
+    </main>
   );
 }
 

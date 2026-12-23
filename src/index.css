@@ -10,14 +10,14 @@
 
   /* Typography */
   --font-family: 'Inter', sans-serif;
-  --font-size-body: 14px;
+  --font-size-body: 0.875rem;
   --font-weight-regular: 400;
   --font-weight-semi-bold: 600;
   --font-weight-bold: 700;
 
   /* Layout & Spacing */
-  --border-radius-card: 12px;
-  --border-radius-btn: 8px;
+  --border-radius-card: 0.75rem;
+  --border-radius-btn: 0.5rem;
   --transition-fast: 0.2s ease-in-out;
 }
 /* استایل‌های پایه و ریست عمومی */
@@ -31,8 +31,18 @@ body {
     font-family: var(--font-family);
     font-size: 1rem;
     /* سایز فونت متن اصلی */
-    background-color: var(--color-primary);
-    min-height: 100vh;
+    min-block-size: 100vh;
     background-color: var(--color-grey-900);
-    
+}
+
+/* کاهش حرکت برای کاربرانی که در سیستم‌عامل آن را خواسته‌اند */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
