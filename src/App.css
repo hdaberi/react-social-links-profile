@@ -64,11 +64,17 @@
     border-radius: var(--border-radius-btn);
     font-size: 0.75rem;
     font-weight: var(--font-weight-semi-bold);
-    transition: var(--transition-fast);
 }
 
 .social-network__btn:hover,
 .social-network__btn:active,
 .social-network__btn:focus {
     background-color: var(--color-grey-900);
+}
+
+/* Animate only for users who have not asked the OS to reduce motion. */
+@media (prefers-reduced-motion: no-preference) {
+    .social-network__btn {
+        transition: var(--transition-fast);
+    }
 }

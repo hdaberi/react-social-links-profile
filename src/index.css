@@ -34,15 +34,3 @@ body {
     min-block-size: 100vh;
     background-color: var(--color-grey-900);
 }
-
-/* کاهش حرکت برای کاربرانی که در سیستم‌عامل آن را خواسته‌اند */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-    }
-}
